@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "StornowayVariable-Regular";
+    font-style: normal;
+    font-weight: 100 900;
+    font-stretch: 50% 125%;
+    src: url('/assets/fonts/StornowayVariable-Regular.woff2') format('woff2');
+    /* ascent-override: 98.2%;
+    descent-override: 23.6%;
+    line-gap-override: 0.0%; */
+}
+
